@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Confirmador de diario GED
 // @namespace    http://tampermonkey.net/
-// @version      1.8
+// @version      2
 // @description  Confirma as presenças dos alunos no sistema GED-Sigeduca com atalhos cumulativos, AutoStart e verificação somente leitura (Alt+n)
 // @author       Lucas de Souza Monteiro
 // @match        http://sigeduca.seduc.mt.gov.br/ged/hwmfinalizaperiodofrequencia.aspx?HWGedLancarAvaliacao.aspx*
